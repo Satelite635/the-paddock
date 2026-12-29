@@ -1,0 +1,16 @@
+{
+  "versions": [
+    {
+      "version": 113,
+      "date": "2026-12-29",
+      "download": "",
+      "notes": [
+        "News and update notes in Settings, under Notifications",
+        "Windows notifications for new posts and updates",
+        "UE4SS: install, switch on or off and uninstall it from My mods",
+        "UE4SS mods: add them as a .zip, switch them on or off, remove them",
+        "Setup guide, Copy log and pack checks from version 112"
+      ]
+    }
+  ]
+}
