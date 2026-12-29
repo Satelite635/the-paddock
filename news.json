@@ -1,0 +1,12 @@
+{
+  "posts": [
+    {
+      "id": "welcome-testers",
+      "date": "2026-12-29",
+      "title": "Welcome to the test",
+      "text": "Thanks for testing The Paddock. Open Setup guide on the start screen and follow the five steps.\n\nIf something goes wrong, go to Settings, Help and logs, press Copy log and paste it into your message to me.",
+      "link": "",
+      "linkText": ""
+    }
+  ]
+}
